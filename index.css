@@ -1,0 +1,14 @@
+*{
+    background-color: black;
+    color: white;
+}
+
+.parent{
+    margin-top: 100px;
+    margin-left: 100px;
+    
+}
+
+form input{
+    gap: 80px;
+}
